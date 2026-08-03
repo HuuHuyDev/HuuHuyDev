@@ -1,22 +1,13 @@
 <div align="center">
 
-# 👋 Hi, I'm Ho Huu Huy  
-### 🚀 Fullstack Developer | 💻 React, .NET, NestJS, SQL Server, MongoDB  
+# 👋 Hi, I'm Ho Huu Huy
+### 🚀 Fullstack Developer | 💻 React, .NET, NestJS, SQL Server, MongoDB
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Passionate+about+Fullstack+Development;Love+clean+code+and+scalable+systems;Always+learning+new+technologies" alt="Typing SVG" />
 
-
- 
-
-<!--   ### 🌍 Status & Focus  
-![Status](https://img.shields.io/badge/Status-Available%20for%20Work-brightgreen?style=for-the-badge)  
-![Focus](https://img.shields.io/badge/Focus-Full%20Stack%20Development-blue?style=for-the-badge)  
-![Location](https://img.shields.io/badge/Location-Viet%20Nam-red?style=for-the-badge)     /> -->
 ---
 
-<!--     <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="400" alt="Coding Animation" /> -->
 </div>
-
 
 <div align="center">
 
@@ -28,28 +19,33 @@
 
 <div style="background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); padding: 25px; border-radius: 15px; border-left: 5px solid #06b6d4; margin: 20px 0;">
 
-### 👨‍💻 Fullstack Developer  
+### 👨‍💻 Fullstack Developer
 
-Sinh viên **CNTT - Đại học Sư Phạm Kỹ Thuật Đà Nẵng**  
-Đam mê xây dựng **web app toàn diện**, từ frontend UI đến backend logic.  
+I'm an **Information Technology student** at **The University of Danang - University of Technology and Education (UTE)**.
 
----
-
-### 🎯 Mission  
-Tạo ra các sản phẩm **thân thiện với người dùng** và **hệ thống mạnh mẽ, dễ mở rộng**.
-
-### 🛠️ Core Expertise  
-- **Frontend:** React, Material UI, TailwindCSS  
-- **Backend:** C#, .NET, NestJS, Node.js  
-- **Database:** SQL Server, MongoDB  
-- **DevOps:** Docker, GitHub Actions  
+I am passionate about building **end-to-end web applications**, from creating intuitive user interfaces to developing scalable backend systems.
 
 ---
 
-### 🌱 Current Focus  
-- Microservices Architecture  
-- System Design & Security  
-- Performance Optimization  
+### 🎯 Mission
+
+To build **user-friendly applications** powered by **robust, secure, and scalable systems** that deliver real value.
+
+### 🛠️ Core Expertise
+
+- **Frontend:** React, Material UI, Tailwind CSS
+- **Backend:** C#, .NET, NestJS, Node.js
+- **Database:** SQL Server, MongoDB
+- **DevOps:** Docker, GitHub Actions
+
+---
+
+### 🌱 Currently Learning
+
+- Microservices Architecture
+- System Design
+- Application Security
+- Performance Optimization
 
 </div>
 
@@ -87,7 +83,7 @@ Tạo ra các sản phẩm **thân thiện với người dùng** và **hệ th�
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40"/>
 </p>
 
-### 🛠️ Tools & Others
+### 🛠️ Tools & Technologies
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40"/>
@@ -98,7 +94,8 @@ Tạo ra các sản phẩm **thân thiện với người dùng** và **hệ th�
 
 ---
 
-## 📊 My Statistics
+## 📊 GitHub Statistics
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=horapcode&show_icons=true&theme=radical" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=horapcode&theme=radical" alt="GitHub Streak Stats" />
@@ -110,20 +107,14 @@ Tạo ra các sản phẩm **thân thiện với người dùng** và **hệ th�
 
 ---
 
+## 🌐 Connect with Me
 
----
-
-## 🌐 Connect with me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/h%E1%BB%93-h%E1%BB%AFu-huy-812192349/)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/hohuuhuy205/)
 [![GitHub](https://img.shields.io/badge/GitHub-333?style=for-the-badge&logo=github)](https://github.com/horapcode)
 
+</td>
+</tr>
+</table>
 
-<!-- # 📊GitHub Stats :
-![](https://github-readme-stats.vercel.app/api?username=horapcode&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=horapcode&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=horapcode&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=horapcode&icon=0&color=0)](https://visitcount.itsvg.in)
- -->
+</div>
